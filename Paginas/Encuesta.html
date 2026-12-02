@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Encuesta educativa de Siempre Hay Salida para reflexionar sobre las adicciones, sus riesgos y su prevención.">
+
+    <title>Encuesta | Siempre Hay Salida</title>
+
+    <link rel="stylesheet" href="../Archivos_CSS/Estilos_Encuesta.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script src="../Archivos_JS/Encuesta.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+
+        <div class="brand">
+            <a href="index.html">
+                <span class="brand-mark">SHS</span>
+                <span>Siempre Hay Salida</span>
+            </a>
+        </div>
+
+        <!-- NAVEGACIÓN -->
+        <nav class="main-navigation" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Que_Son_Adicciones.html">¿Qué son?</a></li>
+                <li><a href="Tipos_Adicciones.html">Tipos</a></li>
+                <li><a href="Factores_Riesgo.html">Factores</a></li>
+                <li><a href="Consecuencias.html">Consecuencias</a></li>
+                <li><a href="Prevencion.html">Prevención</a></li>
+                <li><a href="Tarjetas.html">Tarjetas</a></li>
+                <li><a href="Busca_Apoyo.html">Busca apoyo</a></li>
+                <li><a href="Encuesta.html" aria-current="page">Encuesta</a></li>
+                <li><a href="Infografias.html">Infografías</a></li>
+                <li><a href="Fuentes.html">Fuentes</a></li>
+                <li><a href="Acerca_De.html">Acerca de</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="page-content">
+
+        <!-- PORTADA -->
+        <section class="page-heading">
+
+            <p class="eyebrow">REFLEXIONA • APRENDE • PARTICIPA</p>
+
+            <h1>Una oportunidad para reflexionar</h1>
+
+            <p>
+                Las adicciones son un tema que merece nuestra atención.
+                A través de estas preguntas podrás reflexionar sobre
+                sus causas, consecuencias y la importancia de prevenirlas.
+            </p>
+
+        </section>
+
+
+        <!-- INTRODUCCIÓN -->
+        <section class="survey-container" id="survey-container">
+
+            <div class="survey-introduction" id="survey-introduction">
+
+                <div class="intro-icon">💭</div>
+
+                <span class="section-label">ENCUESTA EDUCATIVA</span>
+
+                <h2>Tu reflexión también importa</h2>
+
+                <p>
+                    Esta actividad contiene 13 preguntas que te ayudarán
+                    a comprender mejor el tema de las adicciones.
+                    Lee cada pregunta y selecciona la respuesta que
+                    consideres más adecuada.
+                </p>
+
+                <div class="intro-details">
+
+                    <div class="detail-item">
+                        <span class="detail-icon">📝</span>
+                        <div>
+                            <strong>13 preguntas</strong>
+                            <span>Para reflexionar y aprender</span>
+                        </div>
+                    </div>
+
+                    <div class="detail-item">
+                        <span class="detail-icon">⏱️</span>
+                        <div>
+                            <strong>5-8 minutos</strong>
+                            <span>Tiempo aproximado</span>
+                        </div>
+                    </div>
+
+                    <div class="detail-item">
+                        <span class="detail-icon">🔒</span>
+                        <div>
+                            <strong>Anónima</strong>
+                            <span>No solicita datos personales</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="survey-privacy">
+                    <strong>Antes de comenzar</strong>
+                    <p>
+                        Tus respuestas se utilizarán exclusivamente
+                        con fines educativos y académicos. No es una
+                        evaluación psicológica ni un diagnóstico.
+                        No necesitas compartir experiencias personales.
+                    </p>
+                </div>
+
+                <button type="button" class="primary-button" id="start-button">
+                    Comenzar encuesta <span>→</span>
+                </button>
+
+            </div>
+
+
+            <!-- FORMULARIO -->
+            <form id="survey-form" hidden>
+
+                <!-- PROGRESO -->
+                <div class="progress-section">
+
+                    <div class="progress-information">
+                        <span id="question-counter">Pregunta 1 de 13</span>
+                        <strong id="progress-percentage">8%</strong>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- CONTENIDO DINÁMICO -->
+                <div class="question-content" id="question-content">
+
+                    <!-- JavaScript coloca aquí las preguntas -->
+
+                </div>
+
+
+                <!-- MENSAJE DE VALIDACIÓN -->
+                <p id="validation-message" role="status" aria-live="polite"></p>
+
+
+                <!-- NAVEGACIÓN -->
+                <div class="survey-navigation">
+
+                    <button type="button" class="secondary-button" id="previous-button" disabled>
+                        ← Anterior
+                    </button>
+
+                    <button type="button" class="primary-button" id="next-button">
+                        Siguiente →
+                    </button>
+
+                    <button type="submit" class="primary-button" id="submit-button" hidden>
+                        Finalizar encuesta ✓
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <!-- PANTALLA FINAL -->
+            <section class="survey-completion" id="survey-completion" hidden>
+
+                <div class="completion-icon">✓</div>
+
+                <span class="section-label">ACTIVIDAD COMPLETADA</span>
+
+                <h2>¡Gracias por participar!</h2>
+
+                <p>
+                    Has dedicado unos minutos a reflexionar sobre
+                    un tema importante para la salud y el bienestar.
+                </p>
+
+                <div class="reflection-box">
+
+                    <span>💡</span>
+
+                    <h3>Una reflexión para recordar</h3>
+
+                    <p>
+                        Comprender las adicciones nos permite reconocer
+                        la importancia de la prevención, evitar los
+                        prejuicios y promover espacios donde las personas
+                        puedan recibir orientación y apoyo.
+                    </p>
+
+                </div>
+
+                <p class="completion-message" id="completion-message" role="status" aria-live="polite">
+                    Preparando el envío de tus respuestas...
+                </p>
+
+                <button type="button" class="primary-button" id="restart-button">
+                    Volver a realizar la encuesta
+                </button>
+
+            </section>
+
+        </section>
+
+
+        <!-- RECORDATORIO -->
+        <section class="final-reminder">
+
+            <span>🤝</span>
+
+            <div>
+                <h2>Informarse también es prevenir</h2>
+
+                <p>
+                    Recuerda que buscar información confiable,
+                    hablar con personas de confianza y acudir
+                    a profesionales son acciones importantes.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+
+        <p><strong>Siempre Hay Salida</strong></p>
+
+        <p>
+            Sitio web educativo de prevención y concientización
+            sobre las adicciones.
+        </p>
+
+        <p class="academic-notice">
+            Este sitio forma parte de un proyecto escolar.
+            Su contenido tiene fines exclusivamente educativos
+            y no persigue ningún propósito comercial ni lucrativo.
+        </p>
+
+    </footer>
+
+</body>
+</html>

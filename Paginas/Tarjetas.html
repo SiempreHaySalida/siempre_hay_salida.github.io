@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tarjetas interactivas para aprender sobre las adicciones, sus riesgos, consecuencias y prevención.">
+    <link rel="stylesheet" href="../Archivos_CSS/Estilos_Tarjetas.css">
+    <title>Tarjetas interactivas | Siempre Hay Salida</title>
+    <script src="../Archivos_JS/Tarjetas.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="brand">
+        <a href="index.html" aria-label="Siempre Hay Salida, página de inicio">
+            <span class="brand-mark" aria-hidden="true">SHS</span>
+            <span>Siempre Hay Salida</span>
+        </a>
+    </div>
+
+            <!-- ================= NAVEGACIÓN ================= -->
+
+        
+<nav class="main-navigation" aria-label="Menú principal">
+
+    <ul>
+
+        <li><a href="index.html">Inicio</a></li>
+
+        <li><a href="Que_Son_Adicciones.html">¿Qué son?</a></li>
+
+        <li><a href="Tipos_Adicciones.html">Tipos</a></li>
+
+        <li><a href="Factores_Riesgo.html">Factores</a></li>
+
+        <li><a href="Consecuencias.html">Consecuencias</a></li>
+
+        <li><a href="Prevencion.html">Prevención</a></li>
+
+        <li>
+            <a href="Tarjetas.html" aria-current="page">
+                Tarjetas
+            </a>
+        </li>
+
+        <li><a href="Busca_Apoyo.html">Busca apoyo</a></li>
+
+        <li><a href="Encuesta.html">Encuesta</a></li>
+
+        <li><a href="Infografias.html">Infografías</a></li>
+
+        <li><a href="Fuentes.html">Fuentes</a></li>
+
+        <li><a href="Acerca_De.html">Acerca de</a></li>
+
+
+    </ul>
+
+</nav>
+
+
+
+</header>
+
+<main class="page-content">
+    <header class="page-heading" data-reveal>
+        <p class="eyebrow">APRENDE Y DESCUBRE</p>
+        <h1>Tarjetas interactivas</h1>
+        <p>Explora diferentes conceptos relacionados con las adicciones. Selecciona una categoría y voltea las tarjetas para conocer la información.</p>
+    </header>
+
+    <section class="cards-introduction" data-reveal aria-label="Instrucciones">
+        <div>
+            <h2>¿Cómo funcionan?</h2>
+            <p>Lee la pregunta o el concepto que aparece al frente y selecciona la tarjeta para descubrir su explicación. Puedes volver a seleccionarla para regresar.</p>
+        </div>
+        <div class="cards-counter" aria-live="polite">
+            <strong id="visible-count">24</strong>
+            <span>tarjetas visibles</span>
+        </div>
+    </section>
+
+    <section class="cards-explorer" aria-label="Explorador de tarjetas">
+        <div class="category-filters" data-reveal role="group" aria-label="Filtrar tarjetas por tema">
+            <button class="filter-button active" type="button" data-filter="todos" aria-pressed="true">Todas</button>
+            <button class="filter-button" type="button" data-filter="conceptos" aria-pressed="false">¿Qué son?</button>
+            <button class="filter-button" type="button" data-filter="tipos" aria-pressed="false">Tipos</button>
+            <button class="filter-button" type="button" data-filter="riesgos" aria-pressed="false">Factores de riesgo</button>
+            <button class="filter-button" type="button" data-filter="consecuencias" aria-pressed="false">Consecuencias</button>
+            <button class="filter-button" type="button" data-filter="prevencion" aria-pressed="false">Prevención</button>
+            <button class="filter-button" type="button" data-filter="apoyo" aria-pressed="false">Busca apoyo</button>
+        </div>
+
+        <div class="cards-grid" id="cards-grid">
+
+            <!-- ¿QUÉ SON LAS ADICCIONES? -->
+            <article class="flashcard" data-reveal data-category="conceptos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: ¿Qué es una adicción?">
+                    <span class="card-face card-front">
+                        <span class="card-category">Conceptos básicos</span>
+                        <span class="card-symbol">?</span>
+                        <strong>¿Qué es una adicción?</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Conceptos básicos</span>
+                        <strong>Adicción</strong>
+                        <span>Es un problema que puede involucrar un patrón de consumo o conducta difícil de controlar, que continúa a pesar de sus consecuencias negativas.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="conceptos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: ¿Qué son las sustancias psicoactivas?">
+                    <span class="card-face card-front">
+                        <span class="card-category">Conceptos básicos</span>
+                        <span class="card-symbol">✦</span>
+                        <strong>¿Qué son las sustancias psicoactivas?</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Conceptos básicos</span>
+                        <strong>Sustancias psicoactivas</strong>
+                        <span>Son sustancias que pueden modificar procesos mentales como la percepción, la conciencia, la cognición, el estado de ánimo y las emociones.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="conceptos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: ¿Qué significa dependencia?">
+                    <span class="card-face card-front">
+                        <span class="card-category">Conceptos básicos</span>
+                        <span class="card-symbol">↔</span>
+                        <strong>¿Qué significa dependencia?</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Conceptos básicos</span>
+                        <strong>Dependencia</strong>
+                        <span>Es una situación en la que una persona presenta dificultades para controlar el consumo de una sustancia o una conducta, y puede continuar a pesar de sus consecuencias negativas.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="conceptos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: ¿Cuándo existe un problema?">
+                    <span class="card-face card-front">
+                        <span class="card-category">Conceptos básicos</span>
+                        <span class="card-symbol">!</span>
+                        <strong>¿Cuándo existe un problema?</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Conceptos básicos</span>
+                        <strong>Señales para prestar atención</strong>
+                        <span>Cuando el consumo o una conducta se vuelve difícil de controlar y comienza a generar consecuencias negativas en la salud, las relaciones o las actividades cotidianas.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <!-- TIPOS DE ADICCIONES -->
+            <article class="flashcard" data-reveal data-category="tipos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Alcohol">
+                    <span class="card-face card-front">
+                        <span class="card-category">Tipos de adicciones</span>
+                        <span class="card-symbol">A</span>
+                        <strong>Alcohol</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Tipos de adicciones</span>
+                        <strong>Consumo de alcohol</strong>
+                        <span>El alcohol es una sustancia psicoactiva. Su consumo puede representar riesgos para la salud y, cuando se vuelve difícil de controlar, puede generar consecuencias negativas.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="tipos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Tabaco y nicotina">
+                    <span class="card-face card-front">
+                        <span class="card-category">Tipos de adicciones</span>
+                        <span class="card-symbol">N</span>
+                        <strong>Tabaco y nicotina</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Tipos de adicciones</span>
+                        <strong>Tabaco y nicotina</strong>
+                        <span>La nicotina está presente en los productos de tabaco y puede generar dependencia. El consumo de tabaco representa riesgos para la salud.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="tipos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Otras sustancias">
+                    <span class="card-face card-front">
+                        <span class="card-category">Tipos de adicciones</span>
+                        <span class="card-symbol">+</span>
+                        <strong>Otras sustancias</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Tipos de adicciones</span>
+                        <strong>Ejemplos</strong>
+                        <span>Entre las sustancias psicoactivas mencionadas en el sitio se encuentran cannabis, opioides, anfetaminas y cocaína. Su consumo puede afectar la salud física y mental.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="tipos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Adicciones conductuales">
+                    <span class="card-face card-front">
+                        <span class="card-category">Tipos de adicciones</span>
+                        <span class="card-symbol">↻</span>
+                        <strong>Adicciones conductuales</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Tipos de adicciones</span>
+                        <strong>Conductas repetitivas</strong>
+                        <span>Son patrones de comportamiento repetitivos que pueden generar dependencia sin que intervenga el consumo de una sustancia. Algunos ejemplos son el trastorno por videojuegos y el trastorno por juego de apuestas.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <!-- FACTORES DE RIESGO -->
+            <article class="flashcard" data-reveal data-category="riesgos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Factores individuales">
+                    <span class="card-face card-front">
+                        <span class="card-category">Factores de riesgo</span>
+                        <span class="card-symbol">01</span>
+                        <strong>Factores individuales</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Factores de riesgo</span>
+                        <strong>Situaciones personales</strong>
+                        <span>Incluyen dificultades para manejar las emociones, impulsividad y problemas de autoestima. Desarrollar habilidades emocionales puede ayudar a proteger a una persona.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="riesgos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Factores familiares">
+                    <span class="card-face card-front">
+                        <span class="card-category">Factores de riesgo</span>
+                        <span class="card-symbol">02</span>
+                        <strong>Factores familiares</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Factores de riesgo</span>
+                        <strong>Entorno familiar</strong>
+                        <span>Los conflictos familiares frecuentes, la falta de comunicación y la ausencia de apoyo familiar pueden dificultar que una persona comparta sus problemas y busque orientación.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="riesgos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Factores escolares">
+                    <span class="card-face card-front">
+                        <span class="card-category">Factores de riesgo</span>
+                        <span class="card-symbol">03</span>
+                        <strong>Factores escolares</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Factores de riesgo</span>
+                        <strong>Ambiente educativo</strong>
+                        <span>El acoso escolar, los problemas de convivencia y la falta de integración escolar pueden generar dificultades emocionales. Un ambiente respetuoso y seguro ayuda a prevenir situaciones de riesgo.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="riesgos">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Factores sociales">
+                    <span class="card-face card-front">
+                        <span class="card-category">Factores de riesgo</span>
+                        <span class="card-symbol">04</span>
+                        <strong>Factores sociales</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Factores de riesgo</span>
+                        <strong>Entorno social</strong>
+                        <span>La presión social, el fácil acceso a sustancias y la influencia de grupos de amigos pueden influir en las decisiones. Contar con amistades que respeten los límites ayuda a enfrentar estas situaciones.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <!-- CONSECUENCIAS -->
+            <article class="flashcard" data-reveal data-category="consecuencias">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Consecuencias en la salud">
+                    <span class="card-face card-front">
+                        <span class="card-category">Consecuencias</span>
+                        <span class="card-symbol">♥</span>
+                        <strong>Salud</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Consecuencias</span>
+                        <strong>Salud física y emocional</strong>
+                        <span>El consumo problemático de sustancias y algunas conductas adictivas pueden relacionarse con alteraciones en la salud física, afectaciones en la salud mental, problemas de sueño y mayor riesgo de enfermedades.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="consecuencias">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Consecuencias en la familia">
+                    <span class="card-face card-front">
+                        <span class="card-category">Consecuencias</span>
+                        <span class="card-symbol">⌂</span>
+                        <strong>Familia</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Consecuencias</span>
+                        <strong>Relaciones familiares</strong>
+                        <span>Las adicciones pueden modificar la convivencia y generar conflictos familiares, pérdida de confianza, dificultades en la comunicación, preocupación y tensión dentro del hogar.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="consecuencias">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Consecuencias en la escuela">
+                    <span class="card-face card-front">
+                        <span class="card-category">Consecuencias</span>
+                        <span class="card-symbol">▤</span>
+                        <strong>Escuela</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Consecuencias</span>
+                        <strong>Actividades escolares</strong>
+                        <span>Las dificultades relacionadas con una adicción pueden interferir en el aprendizaje, disminuir el rendimiento académico, dificultar la concentración y provocar el descuido de responsabilidades escolares.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="consecuencias">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Consecuencias sociales">
+                    <span class="card-face card-front">
+                        <span class="card-category">Consecuencias</span>
+                        <span class="card-symbol">◎</span>
+                        <strong>Sociedad</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Consecuencias</span>
+                        <strong>Convivencia social</strong>
+                        <span>También pueden presentarse dificultades en las relaciones sociales, problemas de convivencia, aislamiento social y menor participación en actividades comunitarias.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <!-- PREVENCIÓN -->
+            <article class="flashcard" data-reveal data-category="prevencion">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Hábitos saludables">
+                    <span class="card-face card-front">
+                        <span class="card-category">Prevención</span>
+                        <span class="card-symbol">✚</span>
+                        <strong>Hábitos saludables</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Prevención</span>
+                        <strong>Cuida tu bienestar</strong>
+                        <span>Realizar actividad física, mantener una alimentación equilibrada, establecer horarios de descanso y participar en actividades recreativas favorece el bienestar físico y emocional.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="prevencion">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Red de apoyo">
+                    <span class="card-face card-front">
+                        <span class="card-category">Prevención</span>
+                        <span class="card-symbol">⌁</span>
+                        <strong>Red de apoyo</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Prevención</span>
+                        <strong>Personas de confianza</strong>
+                        <span>Mantener comunicación con la familia, buscar apoyo de amistades de confianza, acudir a orientadores escolares y solicitar orientación profesional cuando sea necesario.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="prevencion">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Decisiones informadas">
+                    <span class="card-face card-front">
+                        <span class="card-category">Prevención</span>
+                        <span class="card-symbol">✓</span>
+                        <strong>Decisiones informadas</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Prevención</span>
+                        <strong>Infórmate y establece límites</strong>
+                        <span>Informarse mediante fuentes confiables, reconocer situaciones de riesgo, aprender a establecer límites y evitar situaciones de presión social ayuda a tomar decisiones responsables.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="prevencion">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Habilidades para prevenir">
+                    <span class="card-face card-front">
+                        <span class="card-category">Prevención</span>
+                        <span class="card-symbol">★</span>
+                        <strong>Habilidades para prevenir</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Prevención</span>
+                        <strong>Habilidades personales</strong>
+                        <span>El autoconocimiento, el manejo de emociones, la comunicación asertiva y la resolución de problemas permiten enfrentar situaciones difíciles y tomar decisiones que favorezcan el bienestar.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <!-- BUSCA APOYO -->
+            <article class="flashcard" data-reveal data-category="apoyo">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Persona adulta de confianza">
+                    <span class="card-face card-front">
+                        <span class="card-category">Busca apoyo</span>
+                        <span class="card-symbol">♡</span>
+                        <strong>Persona adulta de confianza</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Busca apoyo</span>
+                        <strong>Hablar es un primer paso</strong>
+                        <span>Hablar con un familiar o una persona adulta de confianza puede ser un primer paso para recibir orientación y acompañamiento. Si eres menor de edad, puedes pedirle que te acompañe.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="apoyo">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Orientación escolar">
+                    <span class="card-face card-front">
+                        <span class="card-category">Busca apoyo</span>
+                        <span class="card-symbol">▣</span>
+                        <strong>Orientación escolar</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Busca apoyo</span>
+                        <strong>Apoyo en la escuela</strong>
+                        <span>Es posible acudir al personal de orientación educativa, trabajo social o personal de salud escolar para solicitar información y apoyo.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="apoyo">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Atención profesional">
+                    <span class="card-face card-front">
+                        <span class="card-category">Busca apoyo</span>
+                        <span class="card-symbol">+</span>
+                        <strong>Atención profesional</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Busca apoyo</span>
+                        <strong>Orientación especializada</strong>
+                        <span>Las instituciones de salud pueden brindar orientación y atención profesional de acuerdo con las necesidades de cada persona. En México también puedes consultar información de CONASAMA.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+            <article class="flashcard" data-reveal data-category="apoyo">
+                <button class="flashcard-inner" type="button" aria-pressed="false" aria-label="Voltear tarjeta: Emergencias">
+                    <span class="card-face card-front">
+                        <span class="card-category">Busca apoyo</span>
+                        <span class="card-symbol">911</span>
+                        <strong>¿Qué hacer ante una emergencia?</strong>
+                        <span class="card-hint">Haz clic para descubrir</span>
+                    </span>
+                    <span class="card-face card-back">
+                        <span class="card-category">Busca apoyo</span>
+                        <strong>Número de emergencias: 911</strong>
+                        <span>Si existe peligro inmediato o una urgencia médica, solicita ayuda a los servicios de emergencia llamando al 911.</span>
+                        <span class="card-hint">Haz clic para regresar</span>
+                    </span>
+                </button>
+            </article>
+
+        </div>
+    </section>
+
+    <aside class="cards-reminder" data-reveal>
+        <h2>Recuerda</h2>
+        <p>La información ayuda a reconocer riesgos, prevenir situaciones difíciles y conocer cuándo buscar orientación. Pedir apoyo es un paso importante para cuidar la salud y el bienestar.</p>
+    </aside>
+
+    
+    <nav class="page-navigation" aria-label="Navegación entre apartados" data-reveal>
+        <a class="previous-page" href="index.html">← Anterior: Inicio</a>
+        <a class="next-page" href="Que_Son_Adicciones.html">Siguiente: ¿Qué son las adicciones? →</a>
+    </nav>
+</main>
+
+<footer class="site-footer">
+    <p><strong>Aviso:</strong> este sitio es informativo y educativo. No sustituye la atención de un profesional de la salud.</p>
+</footer>
+
+</body>
+</html>
